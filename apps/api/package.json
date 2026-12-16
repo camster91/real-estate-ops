@@ -15,7 +15,7 @@
 		"@reo/config": "workspace:*",
 		"@reo/db": "workspace:*",
 		"@reo/domain": "workspace:*",
-		"fastify": "5.12.8",
+		"fastify": "5.12.9",
 		"openid-client": "6.9.1",
 		"pg": "8.23.1"
 	},
